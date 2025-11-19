@@ -1,0 +1,23 @@
+{
+  "name": "sla-pro-backend",
+  "version": "1.0.0",
+  "description": "Node.js backend for SLA Pro: Automated Escalation System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "mysql",
+    "node",
+    "sla"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mysql2": "^3.15.3",
+    "node-cron": "^3.0.3"
+  }
+}

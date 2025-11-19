@@ -1,0 +1,16 @@
+Directories to ignore
+
+node_modules
+/frontend/build
+/frontend/.vscode
+/backend/node_modules
+
+Configuration files to ignore (CRITICAL for security)
+
+.DS_Store
+*.log
+*.env
+
+The file that contains your password
+
+/backend/server.js
